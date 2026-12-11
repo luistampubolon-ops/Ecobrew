@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse EcoBrew coffee, candles, body scrubs and organic fertilizer.">
+  <title>Products | EcoBrew</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="EcoBrew home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#d4a24c"/><path d="M12 22c0-6 4-10 14-11 0 9-4 14-10 14-2 0-4-1-4-3z" fill="#f6efe6"/><path d="M13 27c4-5 8-8 12-10" stroke="#16291f" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        <span>Eco<em>Brew</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="impact.html">Our Impact</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow" style="color:#e9c79b">Products</span>
+      <h1>Taste It. Use It. Grow It.</h1>
+      <p>From freshly brewed coffee to eco products made from the very same beans.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="coffee">☕ Coffee</button>
+        <button class="filter-btn" data-filter="candle">🕯️ Candles</button>
+        <button class="filter-btn" data-filter="scrub">🧴 Body Care</button>
+        <button class="filter-btn" data-filter="garden">🌱 Garden</button>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Coffee -->
+        <div class="product" data-category="coffee"><div class="thumb coffee">☕</div><div class="body"><span class="tag">Coffee</span><h3>Classic Espresso</h3><p>Rich, bold double shot from medium-dark roasted Sumatra beans.</p><span class="price">Rp 22.000</span></div></div>
+        <div class="product" data-category="coffee"><div class="thumb coffee">🥛</div><div class="body"><span class="tag">Coffee</span><h3>Cafe Latte</h3><p>Smooth espresso with steamed fresh milk and light foam.</p><span class="price">Rp 30.000</span></div></div>
+        <div class="product" data-category="coffee"><div class="thumb coffee">🧊</div><div class="body"><span class="tag">Coffee</span><h3>Caramel Cold Brew</h3><p>Steeped for 18 hours, finished with a touch of caramel.</p><span class="price">Rp 32.000</span></div></div>
+        <div class="product" data-category="coffee"><div class="thumb coffee">🥤</div><div class="body"><span class="tag">Coffee</span><h3>Kopi Susu Gula Aren</h3><p>Our signature iced milk coffee sweetened with palm sugar.</p><span class="price">Rp 28.000</span></div></div>
+
+        <!-- Candles -->
+        <div class="product" data-category="candle"><div class="thumb candle">🕯️</div><div class="body"><span class="tag">Candle</span><h3>Coffee Ground Candle</h3><p>Soy wax candle with real coffee grounds. Burns about 35 hours.</p><span class="price">Rp 65.000</span></div></div>
+        <div class="product" data-category="candle"><div class="thumb candle">🍦</div><div class="body"><span class="tag">Candle</span><h3>Vanilla Latte Candle</h3><p>Sweet vanilla notes blended with a warm roasted aroma.</p><span class="price">Rp 75.000</span></div></div>
+
+        <!-- Body care -->
+        <div class="product" data-category="scrub"><div class="thumb scrub">🧴</div><div class="body"><span class="tag">Body Care</span><h3>Espresso Body Scrub</h3><p>Exfoliates and energizes skin with natural caffeine.</p><span class="price">Rp 55.000</span></div></div>
+        <div class="product" data-category="scrub"><div class="thumb scrub">🧖</div><div class="body"><span class="tag">Body Care</span><h3>Gentle Face Scrub</h3><p>A finer grind and honey for daily gentle exfoliation.</p><span class="price">Rp 49.000</span></div></div>
+
+        <!-- Garden -->
+        <div class="product" data-category="garden"><div class="thumb garden">🌱</div><div class="body"><span class="tag">Garden</span><h3>Organic Garden Compost</h3><p>Nutrient-rich compost made from coffee grounds. 1 kg pack.</p><span class="price">Rp 25.000</span></div></div>
+        <div class="product" data-category="garden"><div class="thumb garden">🪴</div><div class="body"><span class="tag">Garden</span><h3>Plant Booster Pack</h3><p>Fertilizer plus a mini guide to healthier houseplants.</p><span class="price">Rp 40.000</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY OUR PRODUCTS -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why EcoBrew</span>
+        <h2>Made with Care, Made to Last</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card reveal"><div class="icon">♻️</div><h3>Recycled Ingredients</h3><p>Our eco products use grounds collected from our own cups.</p></div>
+        <div class="card reveal"><div class="icon">🧪</div><h3>Safe &amp; Natural</h3><p>No harsh chemicals. Soy wax, natural oils and plant-based ingredients.</p></div>
+        <div class="card reveal"><div class="icon">📦</div><h3>Plastic-Free Packaging</h3><p>Every product ships in compostable or reusable packaging.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container reveal">
+      <h2>Want to Order or Buy in Bulk?</h2>
+      <p>Send us a message and we will help you with orders, gifts or corporate packages.</p>
+      <a href="contact.html" class="btn btn-primary" style="background:#fff;color:var(--leaf-dark)">Contact Us</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>EcoBrew</h4>
+          <p>Specialty coffee and eco products made from recycled coffee grounds. Every cup has a second life.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><p>Jl. Contoh Raya No. 88, Pekanbaru</p></li>
+            <li><p>hello@ecobrew.example</p></li>
+            <li><p>+62 812-0000-0000</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year">2026</span> EcoBrew. A student project - fictional company.</div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
